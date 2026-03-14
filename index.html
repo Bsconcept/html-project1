@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - HTML Project</title>
+    <!-- Link to CSS file from previous checkpoint -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fallback styles in case CSS isn't loaded yet -->
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; }
+        nav { background: #333; padding: 1rem; }
+        nav ul { list-style: none; display: flex; gap: 2rem; }
+        nav ul li a { color: white; text-decoration: none; }
+        section { padding: 3rem 2rem; }
+        footer { background: #333; color: white; text-align: center; padding: 1rem; }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar with local links -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section with Video -->
+        <section id="home">
+            <h1>Welcome to My Portfolio</h1>
+            <article>
+                <h2>Introduction Video</h2>
+                <!-- Video element -->
+                <video width="100%" height="auto" controls>
+                    <source src="intro-video.mp4" type="video/mp4">
+                    <source src="intro-video.webm" type="video/webm">
+                    Your browser does not support the video tag. 
+                    <a href="intro-video.mp4">Download the video</a>
+                </video>
+                <p>Welcome to my professional portfolio. I'm passionate about creating amazing web experiences.</p>
+            </article>
+            
+            <!-- Audio element -->
+            <article>
+                <h3>Background Music</h3>
+                <audio controls>
+                    <source src="background-music.mp3" type="audio/mpeg">
+                    <source src="background-music.ogg" type="audio/ogg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <figure>
+                <img src="profile-placeholder.jpg" alt="Profile Picture" width="200">
+                <figcaption>Professional Profile Picture</figcaption>
+            </figure>
+            
+            <article>
+                <h3>Personal Information</h3>
+                <!-- Using lists -->
+                <ul>
+                    <li><strong>Name:</strong> John Doe</li>
+                    <li><strong>Location:</strong> New York, USA</li>
+                    <li><strong>Experience:</strong> 5+ years</li>
+                    <li><strong>Specialization:</strong> Frontend Development</li>
+                </ul>
+                
+                <h3>Skills</h3>
+                <!-- Nested list -->
+                <ul>
+                    <li>Frontend Development
+                        <ul>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>React</li>
+                        </ul>
+                    </li>
+                    <li>Backend Basics
+                        <ul>
+                            <li>Node.js</li>
+                            <li>Python</li>
+                        </ul>
+                    </li>
+                    <li>Design Tools
+                        <ul>
+                            <li>Figma</li>
+                            <li>Adobe XD</li>
+                        </ul>
+                    </li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Work Section with Table -->
+        <section id="work">
+            <h2>My Work Experience</h2>
+            
+            <!-- Table for work experience -->
+            <table border="1" cellpadding="10" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Company</th>
+                        <th>Position</th>
+                        <th>Achievements</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024 - Present</td>
+                        <td>Tech Solutions Inc.</td>
+                        <td>Senior Frontend Developer</td>
+                        <td>
+                            <ul>
+                                <li>Led team of 5 developers</li>
+                                <li>Redesigned company website</li>
+                                <li>Increased performance by 40%</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2022 - 2024</td>
+                        <td>WebCraft Agency</td>
+                        <td>Frontend Developer</td>
+                        <td>
+                            <ul>
+                                <li>Developed 20+ client websites</li>
+                                <li>Implemented responsive designs</li>
+                                <li>Mentored junior developers</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2020 - 2022</td>
+                        <td>StartUp Hub</td>
+                        <td>Junior Web Developer</td>
+                        <td>
+                            <ul>
+                                <li>Built interactive UI components</li>
+                                <li>Maintained existing codebase</li>
+                                <li>Collaborated with design team</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Projects showcase -->
+            <h3>Featured Projects</h3>
+            <div class="projects-grid">
+                <article>
+                    <h4>E-Commerce Platform</h4>
+                    <p>A fully responsive e-commerce website built with React and Node.js</p>
+                    <ul>
+                        <li>Implemented shopping cart functionality</li>
+                        <li>Integrated payment gateway</li>
+                        <li>User authentication system</li>
+                    </ul>
+                </article>
+                
+                <article>
+                    <h4>Portfolio Template</h4>
+                    <p>A modern portfolio template for creative professionals</p>
+                    <ul>
+                        <li>Customizable sections</li>
+                        <li>Dark/Light mode toggle</li>
+                        <li>Animations and transitions</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume">
+            <h2>Resume</h2>
+            
+            <!-- Education Table -->
+            <h3>Education</h3>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Master's in Computer Science</td>
+                        <td>Stanford University</td>
+                        <td>2022</td>
+                        <td>3.8 GPA</td>
+                    </tr>
+                    <tr>
+                        <td>Bachelor's in Web Development</td>
+                        <td>MIT</td>
+                        <td>2020</td>
+                        <td>First Class</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Certifications</h3>
+            <!-- Ordered list -->
+            <ol>
+                <li>Advanced React Certification - Meta (2024)</li>
+                <li>JavaScript Algorithms - freeCodeCamp (2023)</li>
+                <li>Responsive Web Design - Coursera (2022)</li>
+                <li>AWS Cloud Practitioner - Amazon (2021)</li>
+            </ol>
+
+            <h3>Languages</h3>
+            <!-- Description list -->
+            <dl>
+                <dt><strong>English</strong></dt>
+                <dd>Native or bilingual proficiency</dd>
+                <dt><strong>Spanish</strong></dt>
+                <dd>Professional working proficiency</dd>
+                <dt><strong>French</strong></dt>
+                <dd>Elementary proficiency</dd>
+            </dl>
+
+            <!-- Download resume link (local) -->
+            <p><a href="resume.pdf" download>📄 Download Resume (PDF)</a></p>
+        </section>
+
+        <!-- Contact Section with HTML Form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            
+            <form action="/submit-form" method="post">
+                <!-- Personal Information -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required minlength="2"><br><br>
+                    
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required><br><br>
+                    
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" pattern="[0-9+\-\s]+"><br><br>
+                    
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob"><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Contact Preferences</legend>
+                    
+                    <label for="contact-method">Preferred contact method:</label><br>
+                    <select id="contact-method" name="contact-method">
+                        <option value="email">Email</option>
+                        <option value="phone">Phone</option>
+                        <option value="whatsapp">WhatsApp</option>
+                    </select><br><br>
+
+                    <label>Best time to contact:</label><br>
+                    <input type="radio" id="morning" name="contact-time" value="morning">
+                    <label for="morning">Morning (9AM - 12PM)</label><br>
+                    <input type="radio" id="afternoon" name="contact-time" value="afternoon">
+                    <label for="afternoon">Afternoon (1PM - 5PM)</label><br>
+                    <input type="radio" id="evening" name="contact-time" value="evening">
+                    <label for="evening">Evening (6PM - 9PM)</label><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Message Details</legend>
+                    
+                    <label for="subject">Subject:</label><br>
+                    <input type="text" id="subject" name="subject" list="subjects" placeholder="Choose or type subject">
+                    <datalist id="subjects">
+                        <option value="Job Opportunity">
+                        <option value="Project Collaboration">
+                        <option value="Freelance Work">
+                        <option value="General Inquiry">
+                    </datalist><br><br>
+
+                    <label for="message">Your Message:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="50" placeholder="Type your message here..." required></textarea><br><br>
+
+                    <label for="priority">Priority Level:</label><br>
+                    <input type="range" id="priority" name="priority" min="1" max="5" value="3"><br><br>
+
+                    <label>
+                        <input type="checkbox" name="newsletter" value="subscribe">
+                        Subscribe to my newsletter
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" name="terms" required>
+                        I agree to the <a href="#terms">terms and conditions</a>
+                    </label><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>File Upload</legend>
+                    <label for="file">Attach File (optional):</label><br>
+                    <input type="file" id="file" name="attachment" accept=".pdf,.doc,.docx,.jpg"><br>
+                    <small>Accepted formats: PDF, DOC, JPG (Max 5MB)</small><br><br>
+                </fieldset>
+
+                <!-- Form buttons -->
+                <button type="submit">Send Message</button>
+                <button type="reset">Clear Form</button>
+            </form>
+
+            <!-- Alternative contact information -->
+            <aside>
+                <h3>Other ways to reach me</h3>
+                <address>
+                    <p>📧 Email: john.doe@example.com</p>
+                    <p>📞 Phone: +1 (555) 123-4567</p>
+                    <p>📍 Address: 123 Web Dev Street, Silicon Valley, CA 94000</p>
+                </address>
+
+                <!-- Social media links -->
+                <div>
+                    <h4>Follow me:</h4>
+                    <ul>
+                        <li><a href="https://linkedin.com/in/johndoe" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://github.com/johndoe" target="_blank">GitHub</a></li>
+                        <li><a href="https://twitter.com/johndoe" target="_blank">Twitter</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <p>&copy; 2026 John Doe. All rights reserved.</p>
+            <p>Built with HTML5 and CSS3</p>
+        </div>
+        <div>
+            <!-- Local links in footer -->
+            <ul>
+                <li><a href="#privacy">Privacy Policy</a></li>
+                <li><a href="#terms">Terms of Service</a></li>
+                <li><a href="#sitemap">Sitemap</a></li>
+            </ul>
+        </div>
+        <div>
+            <p>Last updated: March 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
